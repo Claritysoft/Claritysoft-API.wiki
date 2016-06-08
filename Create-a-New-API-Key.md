@@ -16,3 +16,6 @@ To create your API key, follow those steps:
 5.	Select Create New API key
 
 6.	Click Submit. There is no need to fill in any values.
+
+Your new API key will be created and you will see the following:
+![](http://i.imgur.com/OiLEeyY.png)
